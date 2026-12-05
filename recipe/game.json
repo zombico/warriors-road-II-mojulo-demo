@@ -41,6 +41,16 @@
       },
       "style": "charge",
       "tradition": "combatives"
+    },
+    {
+      "id": "mayor",
+      "name": "Mayor",
+      "color": "#c0392b",
+      "hero": {
+        "ref": "sk_8tszkjwxun"
+      },
+      "style": "rushdown",
+      "tradition": "mexican-boxing"
     }
   ],
   "arenas": [
@@ -67,11 +77,12 @@
             "June Lee",
             "Ray",
             "Kenneth",
-            "Kylie"
+            "Kylie",
+            "Mayor"
           ]
         }
       ]
     }
   },
-  "slots": 4
+  "slots": 5
 }

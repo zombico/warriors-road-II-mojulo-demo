@@ -6,7 +6,7 @@ A side-view 3D fighting game, made with [mojulo](https://github.com/zombico/moju
 
 ## The game
 
-- **Fighters:** June Lee (taekwondo), Ray, Kenneth, and Kylie (a drill sergeant: military combatives from a peekaboo guard, charge specials).
+- **Fighters:** June Lee (taekwondo), Ray, Kenneth, Kylie (a drill sergeant: military combatives from a peekaboo guard, charge specials), and Mayor (a Mexican-style pressure boxer: the liver hook, then the uppercut).
 - **Arenas:** Casablanca, Rome, and a training ground.
 - **Modes:** Versus (two players on one keyboard or two gamepads), Versus CPU, Training, and CPU vs CPU.
 
