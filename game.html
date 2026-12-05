@@ -14,7 +14,7 @@
 <script>
 "use strict";
 (function () {
-const VERSUS = {"title":"Warrior's Road II","roster":[{"id":"june","name":"June Lee","archetype":"all-rounder","color":"#3a7be0","recipe":{"id":"june","name":"June Lee","archetype":"all-rounder","cast":"heroic","tradition":"taekwondo","stance":{"open":60,"hips":42,"tilt":5},"normals":{"stand.L":{"family":"cut-kick"},"stand.M":{"family":"side-kick","tune":{"push":260}},"stand.H":{"family":"axe-kick"},"crouch.L":{"family":"crouch-jab"},"crouch.M":{"family":"low-side-kick"},"crouch.H":{"family":"spin-sweep"},"air.L":{"family":"air-kick"},"air.M":{"family":"flying-side-kick"},"air.H":{"family":"tornado-kick"}},"specials":{"neutral":{"id":"fireball"},"forward":{"id":"rising"},"back":{"id":"rush"}},"super":{"id":"super-fireball"},"body":{"height":1685,"arm":1.076,"leg":1.023,"torso":0.88,"girth":1},"bodyPush":"legs"},"character":"sk_ikwhvr9s52"},{"id":"ray","name":"Ray","archetype":"all-rounder","color":"#3a9be0","recipe":{"id":"ray","name":"Ray","archetype":"all-rounder","cast":"heroic","stance":{"open":45,"hips":28,"tilt":8},"normals":{"stand.L":{"family":"jab"},"stand.M":{"family":"straight"},"stand.H":{"family":"roundhouse"},"crouch.L":{"family":"crouch-jab"},"crouch.M":{"family":"low-kick"},"crouch.H":{"family":"sweep"},"air.L":{"family":"air-punch"},"air.M":{"family":"air-kick"},"air.H":{"family":"air-stomp"}},"specials":{"neutral":{"id":"fireball"},"forward":{"id":"rising"},"back":{"id":"rush"}},"super":{"id":"super-fireball"},"body":{"height":1841,"arm":1.068,"leg":0.997,"torso":0.934,"girth":1},"bodyPush":"legs"},"character":"sk_ghafaelibi"},{"id":"kenneth","name":"Kenneth","archetype":"all-rounder","color":"#9a4ae0","recipe":{"id":"kenneth","name":"Kenneth","archetype":"all-rounder","cast":"heroic","stance":{"open":45,"hips":28,"tilt":8},"normals":{"stand.L":{"family":"jab"},"stand.M":{"family":"straight"},"stand.H":{"family":"roundhouse"},"crouch.L":{"family":"crouch-jab"},"crouch.M":{"family":"low-kick"},"crouch.H":{"family":"sweep"},"air.L":{"family":"air-punch"},"air.M":{"family":"air-kick"},"air.H":{"family":"air-stomp"}},"specials":{"neutral":{"id":"fireball"},"forward":{"id":"rising"},"back":{"id":"rush"}},"super":{"id":"super-fireball"},"body":{"height":1839,"arm":1.069,"leg":0.998,"torso":0.935,"girth":1},"bodyPush":"legs"},"character":"sk_f9nqe4cj30"}],"stages":[{"id":"dojo","name":"Dojo","sky":["#2a1d14","#5a3a22"],"floor":"#7a5a3a","crowd":"#3a2a1c"},{"id":"harbor","name":"Harbor","sky":["#13263a","#3b6d8c"],"floor":"#5a6470","crowd":"#22313d"},{"id":"market","name":"Market","sky":["#3a1f2a","#c0704a"],"floor":"#8a6a50","crowd":"#4a2a30"}],"rules":{},"arenas":[{"ref":"sk_z8kjcvvqmh-level-arena-casablanca","name":"Casablanca","src":"levels/sk_z8kjcvvqmh-level-arena-casablanca.html"},{"ref":"sk_z8kjcvvqmh-level-arena-rome","name":"Rome","src":"levels/sk_z8kjcvvqmh-level-arena-rome.html"},{"ref":"sk_z8kjcvvqmh-level-arena-training","name":"Training ground","lab":true,"src":"levels/sk_z8kjcvvqmh-level-arena-training.html"}],"skin":{"p1":"#d4462f","p2":"#2f7fd0","accent":"#f0b63c","ink":"#140e0a","glow":"#ffe3a1"},"words":{"choose":"CHOOSE YOUR WARRIOR","stage":"CHOOSE YOUR ROAD","press":"PRESS START","vs":"VS","ready":"READY","mode":"SELECT MODE"},"tagline":"Every road ends in a fight","credits":[{"role":"Starring","names":["June Lee","Ray","Kenneth"]}],"wire":{"ready":"game-ready","init":"game-init","outcome":"game-outcome","version":1}};
+const VERSUS = {"title":"Warrior's Road II","roster":[{"id":"june","name":"June Lee","archetype":"all-rounder","color":"#3a7be0","recipe":{"id":"june","name":"June Lee","archetype":"all-rounder","cast":"heroic","tradition":"taekwondo","stance":{"open":60,"hips":42,"tilt":5},"normals":{"stand.L":{"family":"cut-kick"},"stand.M":{"family":"side-kick","tune":{"push":260}},"stand.H":{"family":"axe-kick"},"crouch.L":{"family":"crouch-jab"},"crouch.M":{"family":"low-side-kick"},"crouch.H":{"family":"spin-sweep"},"air.L":{"family":"air-kick"},"air.M":{"family":"flying-side-kick"},"air.H":{"family":"tornado-kick"}},"specials":{"neutral":{"id":"fireball"},"forward":{"id":"rising"},"back":{"id":"rush"}},"super":{"id":"super-fireball"},"body":{"height":1685,"arm":1.076,"leg":1.023,"torso":0.88,"girth":1},"bodyPush":"legs"},"character":"sk_ikwhvr9s52"},{"id":"ray","name":"Ray","archetype":"all-rounder","color":"#3a9be0","recipe":{"id":"ray","name":"Ray","archetype":"all-rounder","cast":"heroic","stance":{"open":45,"hips":28,"tilt":8},"normals":{"stand.L":{"family":"jab"},"stand.M":{"family":"straight"},"stand.H":{"family":"roundhouse"},"crouch.L":{"family":"crouch-jab"},"crouch.M":{"family":"low-kick"},"crouch.H":{"family":"sweep"},"air.L":{"family":"air-punch"},"air.M":{"family":"air-kick"},"air.H":{"family":"air-stomp"}},"specials":{"neutral":{"id":"fireball"},"forward":{"id":"rising"},"back":{"id":"rush"}},"super":{"id":"super-fireball"},"body":{"height":1841,"arm":1.068,"leg":0.997,"torso":0.934,"girth":1},"bodyPush":"legs"},"character":"sk_ghafaelibi"},{"id":"kenneth","name":"Kenneth","archetype":"all-rounder","color":"#9a4ae0","recipe":{"id":"kenneth","name":"Kenneth","archetype":"all-rounder","cast":"heroic","stance":{"open":45,"hips":28,"tilt":8},"normals":{"stand.L":{"family":"jab"},"stand.M":{"family":"straight"},"stand.H":{"family":"roundhouse"},"crouch.L":{"family":"crouch-jab"},"crouch.M":{"family":"low-kick"},"crouch.H":{"family":"sweep"},"air.L":{"family":"air-punch"},"air.M":{"family":"air-kick"},"air.H":{"family":"air-stomp"}},"specials":{"neutral":{"id":"fireball"},"forward":{"id":"rising"},"back":{"id":"rush"}},"super":{"id":"super-fireball"},"body":{"height":1839,"arm":1.069,"leg":0.998,"torso":0.935,"girth":1},"bodyPush":"legs"},"character":"sk_f9nqe4cj30"}],"stages":[{"id":"dojo","name":"Dojo","sky":["#2a1d14","#5a3a22"],"floor":"#7a5a3a","crowd":"#3a2a1c"},{"id":"harbor","name":"Harbor","sky":["#13263a","#3b6d8c"],"floor":"#5a6470","crowd":"#22313d"},{"id":"market","name":"Market","sky":["#3a1f2a","#c0704a"],"floor":"#8a6a50","crowd":"#4a2a30"}],"rules":{},"arenas":[{"ref":"sk_z8kjcvvqmh-level-arena-casablanca","name":"Casablanca","src":"levels/sk_z8kjcvvqmh-level-arena-casablanca.html"},{"ref":"sk_z8kjcvvqmh-level-arena-rome","name":"Rome","src":"levels/sk_z8kjcvvqmh-level-arena-rome.html"},{"ref":"sk_z8kjcvvqmh-level-arena-training","name":"Training ground","lab":true,"src":"levels/sk_z8kjcvvqmh-level-arena-training.html"}],"skin":{"p1":"#d4462f","p2":"#2f7fd0","accent":"#f0b63c","ink":"#140e0a","glow":"#ffe3a1"},"words":{"choose":"CHOOSE YOUR WARRIOR","stage":"CHOOSE YOUR ROAD","press":"PRESS START","vs":"VS","ready":"READY","mode":"SELECT MODE"},"tagline":"Every road ends in a fight","credits":[{"role":"Starring","names":["June Lee","Ray","Kenneth"]}],"slots":4,"wire":{"ready":"game-ready","init":"game-init","outcome":"game-outcome","version":1}};
 const VERSUS_FRONT = {"wide":{"subjects":[[50,16,46,84]],"title":{"box":[4,6,92,32]},"menu":{"box":[6,60,30,32]}},"tall":{"subjects":[[8,20,84,56]],"title":{"box":[4,5,92,16]},"menu":{"box":[16,78,68,18]}},"motion":[{"part":"ground","enter":"wipe","at":0},{"part":"subject","enter":"slide","at":200},{"part":"title","enter":"letters","at":480},{"part":"tagline","enter":"fade","at":860},{"part":"menu","enter":"stagger","at":960}]};
 // ── versus-rig.js ──
 /**
@@ -5160,7 +5160,7 @@ const WIRE = VERSUS.wire;
 // THE GAME'S SKIN AND WORDS (a house game's, the rail's: gameworld/warriors-road.js): its sides' colours, its accent, its
 // ink and the words its screens say; a game that names none is drawn as it always was
 const SKIN = { p1: '#ff4a3a', p2: '#3a9aff', accent: '#ffd23a', ink: '#0c0a10', glow: '#7affd2', ...(VERSUS.skin || {}) };
-const WORDS = { choose: 'CHOOSE YOUR FIGHTER', stage: 'STAGE SELECT', press: 'PRESS START', vs: 'VS', ready: 'READY', mode: 'MODE SELECT', ...(VERSUS.words || {}) };
+const WORDS = { choose: 'CHOOSE YOUR FIGHTER', stage: 'STAGE SELECT', press: 'PRESS START', vs: 'VS', ready: 'READY', mode: 'MODE SELECT', soon: 'SOON', ...(VERSUS.words || {}) };
 // how long the face-off holds before the fight (frames)
 const VERSUS_HOLD = 150;
 
@@ -5584,13 +5584,15 @@ function drawSelect() {
     vsText(g, cpuSide ? `CPU \u00b7 ${game.mode === 'watch' ? 'veteran' : VS_LEVELS[game.level]}` : `\u25b2 ${SCHEMES[P.scheme].toUpperCase()} \u25bc`, x, y + 62, 13, cpuSide ? '#bbb' : SKIN.glow, 'center', 700);
     if (P.locked) vsOutlined(g, WORDS.ready, x, H * 0.17, Math.min(30, W / 30), SKIN.glow);
   }
-  // the roster: tiles in rows of up to six, centred along the foot
-  const n = ROSTER.length, cols = Math.min(n, 6), rows = Math.ceil(n / cols);
+  // the roster: tiles in rows of up to six, centred along the foot; past it the game's OPEN seats (VERSUS.slots), a
+  // fighter still to come, drawn and never picked
+  const n = Math.max(ROSTER.length, VERSUS.slots || 0), cols = Math.min(n, 6), rows = Math.ceil(n / cols);
   const c = Math.min(76, (W * 0.56) / cols, (H * 0.15) / rows), gap = 6;
   const x0 = W / 2 - (cols * (c + gap) - gap) / 2, y0 = H * 0.815;
-  ROSTER.forEach((r, k) => {
-    const row = Math.floor(k / cols), inRow = Math.min(cols, n - row * cols);
+  for (let k = 0; k < n; k++) {
+    const r = ROSTER[k], row = Math.floor(k / cols), inRow = Math.min(cols, n - row * cols);
     const x = x0 + ((cols - inRow) * (c + gap)) / 2 + (k % cols) * (c + gap), y = y0 + row * (c + gap);
+    if (!r) { drawOpenSeat(x, y, c); continue; }
     const gr = g.createLinearGradient(0, y, 0, y + c);
     gr.addColorStop(0, vsRgba(r.color, -0.1, 0.95)); gr.addColorStop(1, vsRgba(r.color, -0.6, 0.95));
     g.fillStyle = gr; g.fillRect(x, y, c, c);
@@ -5609,8 +5611,15 @@ function drawSelect() {
       g.strokeStyle = i ? SKIN.p2 : SKIN.p1; g.lineWidth = game.pick[i].locked ? 5 : 3;
       g.strokeRect(x + inset, y + inset, c - inset * 2, c - inset * 2);
     }
-  });
+  }
   vsText(g, schemeHelp(), W / 2, H - 12, 12, 'rgba(255,255,255,0.7)', 'center', 600);
+}
+// an OPEN seat: a dark tile, its edge dashed, a question mark where a fighter will stand
+function drawOpenSeat(x, y, c) {
+  g.fillStyle = vsRgba(SKIN.ink, 0.08, 0.9); g.fillRect(x, y, c, c);
+  g.save(); g.setLineDash([5, 4]); g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 2; g.strokeRect(x + 2, y + 2, c - 4, c - 4); g.restore();
+  vsOutlined(g, '?', x + c / 2, y + c * 0.42, c * 0.42, 'rgba(255,255,255,0.55)');
+  vsText(g, WORDS.soon, x + c / 2, y + c * 0.82, Math.max(9, c * 0.15), 'rgba(255,255,255,0.5)', 'center', 700);
 }
 
 function schemeHelp() {
