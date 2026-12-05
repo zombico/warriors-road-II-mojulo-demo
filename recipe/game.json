@@ -31,6 +31,16 @@
       "hero": {
         "ref": "sk_f9nqe4cj30"
       }
+    },
+    {
+      "id": "kylie",
+      "name": "Kylie",
+      "color": "#6b7a3a",
+      "hero": {
+        "ref": "sk_3309smqsps"
+      },
+      "style": "charge",
+      "tradition": "combatives"
     }
   ],
   "arenas": [
@@ -56,7 +66,8 @@
           "names": [
             "June Lee",
             "Ray",
-            "Kenneth"
+            "Kenneth",
+            "Kylie"
           ]
         }
       ]
