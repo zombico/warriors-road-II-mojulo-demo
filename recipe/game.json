@@ -1,0 +1,65 @@
+{
+  "kind": "game",
+  "engine": "versus",
+  "title": "Warrior's Road II",
+  "house": "warriors-road",
+  "roster": [
+    {
+      "id": "june",
+      "name": "June Lee",
+      "color": "#3a7be0",
+      "hero": {
+        "ref": "sk_ikwhvr9s52"
+      },
+      "tradition": "taekwondo",
+      "tune": {
+        "stand.M": {
+          "push": 260
+        }
+      }
+    },
+    {
+      "id": "ray",
+      "name": "Ray",
+      "hero": {
+        "ref": "sk_ghafaelibi"
+      }
+    },
+    {
+      "id": "kenneth",
+      "name": "Kenneth",
+      "hero": {
+        "ref": "sk_f9nqe4cj30"
+      }
+    }
+  ],
+  "arenas": [
+    {
+      "ref": "sk_z8kjcvvqmh-level-arena-casablanca",
+      "name": "Casablanca"
+    },
+    {
+      "ref": "sk_z8kjcvvqmh-level-arena-rome",
+      "name": "Rome"
+    },
+    {
+      "ref": "sk_z8kjcvvqmh-level-arena-training",
+      "name": "Training ground",
+      "lab": true
+    }
+  ],
+  "front": {
+    "credits": {
+      "roll": [
+        {
+          "role": "Starring",
+          "names": [
+            "June Lee",
+            "Ray",
+            "Kenneth"
+          ]
+        }
+      ]
+    }
+  }
+}
